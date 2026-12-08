@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+logs/
+*.log
+output/
+*.csv
+*.xlsx
+.DS_Store
+

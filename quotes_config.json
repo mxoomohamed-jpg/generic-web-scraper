@@ -1,0 +1,24 @@
+{
+    "start_url": "https://quotes.toscrape.com/",
+    "item_selector": ".quote",
+    "next_page_selector": "li.next a",
+
+    "fields": {
+        "quote": ".text",
+        "author": ".author",
+        "tags": ".tags"
+    },
+
+    "unique_field": "quote",
+
+    "request_settings": {
+        "timeout": 20,
+        "retries": 3,
+        "delay": 1
+    },
+
+    "output": {
+        "folder": "output",
+        "filename": "scraped_data"
+    }
+}
